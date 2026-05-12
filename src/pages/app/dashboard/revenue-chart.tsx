@@ -56,7 +56,7 @@ export function RevenueChart() {
             })} 
             />
 
-            <Line type={"Linear"} strokeWidth={2} dataKey="revenue" stroke={colors.primary} />
+            <Line type="linear" strokeWidth={2} dataKey="revenue" stroke="hsl(var(--primary))" />
           </LineChart>
         </ResponsiveContainer>
       </CardContent>
