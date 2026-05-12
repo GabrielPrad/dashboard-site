@@ -3,6 +3,7 @@ import { MonthRevenueCard } from "./month-revenue-card";
 import { MonthAmountCard } from "./month-orders-amount-cards";
 import { DayOrdersAmountCard } from "./day-orders-amount-card";
 import { RevenueChart } from "./revenue-chart";
+import { ProductChart } from "./popular-products-chart";
 
 
 export function Dashboard () {
@@ -21,6 +22,7 @@ export function Dashboard () {
 
         <div className="grid grid-col-9 gap-4">
           <RevenueChart />
+          <ProductChart />
         </div>
       </div>
     </>

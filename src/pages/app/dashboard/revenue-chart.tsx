@@ -1,6 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../../../components/ui/card";
 import { ResponsiveContainer, LineChart, XAxis, YAxis, CartesianGrid, Line, Tooltip } from 'recharts'
-import colors from "tailwindcss"
+import colors from "tailwindcss/colors"
 
 const data = [
   {
@@ -56,7 +56,8 @@ export function RevenueChart() {
             })} 
             />
 
-            <Line type="linear" strokeWidth={2} dataKey="revenue" stroke="hsl(var(--primary))" />
+            <CartesianGrid vertical={false} className="stroke-muted" />
+            <Line type="linear" strokeWidth={2} dataKey="revenue" stroke={colors.sky[600]} />
           </LineChart>
         </ResponsiveContainer>
       </CardContent>
